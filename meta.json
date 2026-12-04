@@ -1,0 +1,85 @@
+{
+ "id": "w318",
+ "repo": "saigotakamorishokan-daizeiariyoshiate",
+ "repository": "https://github.com/boku-kai/saigotakamorishokan-daizeiariyoshiate",
+ "title": "西郷隆盛書簡 大税有吉宛",
+ "writer": "西郷隆盛",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/13746595",
+   "title": "西郷隆盛書簡　大税有吉宛",
+   "year": 1859,
+   "source": "https://dl.ndl.go.jp/pid/13746595",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/13746595/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/13746595/images/003.jpg",
+     "thumb": "ndl/13746595/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746595/R0000003",
+     "width": 9448,
+     "height": 3363,
+     "rect": [
+      0,
+      230,
+      2850,
+      2850
+     ]
+    },
+    {
+     "file": "ndl/13746595/images/004.jpg",
+     "thumb": "ndl/13746595/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746595/R0000004",
+     "width": 9448,
+     "height": 3363,
+     "rect": [
+      0,
+      230,
+      9448,
+      2850
+     ]
+    },
+    {
+     "file": "ndl/13746595/images/005.jpg",
+     "thumb": "ndl/13746595/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746595/R0000005",
+     "width": 9448,
+     "height": 3363,
+     "rect": [
+      0,
+      230,
+      9448,
+      2850
+     ]
+    },
+    {
+     "file": "ndl/13746595/images/006.jpg",
+     "thumb": "ndl/13746595/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746595/R0000006",
+     "width": 9448,
+     "height": 3363,
+     "rect": [
+      5800,
+      230,
+      3648,
+      2850
+     ]
+    }
+   ]
+  }
+ ]
+}
